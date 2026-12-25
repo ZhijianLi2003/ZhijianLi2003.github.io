@@ -6,9 +6,6 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
-
   - title: "Publications"
     url: "/#-publications"
 
@@ -17,6 +14,9 @@ main:
 
   - title: "Educations and Work experience"
     url: "/#-educations-and-work-experience"
+
+  - title: "Honors and Awards"
+    url: "/#-honors-and-awards"
 
   - title: "Talk and Contact"
     url: "/#-talk-and-contact"
